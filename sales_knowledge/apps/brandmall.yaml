@@ -1,0 +1,42 @@
+{
+  "app_name": "brandmall",
+  "one_line_pitch": "Marketplace de espacios publicitarios para negocios con tráfico o visibilidad comercial.",
+  "description": "BrandMall encaja mejor cuando el negocio tiene ubicación visible, flujo de gente o posibilidades de vender y administrar espacios publicitarios.",
+  "ideal_business_types": [
+    "plaza",
+    "mall",
+    "boutique",
+    "restaurante",
+    "cafe",
+    "tienda visible",
+    "centro comercial"
+  ],
+  "good_fit_signals": [
+    "alto trafico",
+    "ubicacion visible",
+    "plaza",
+    "comercial",
+    "publicidad",
+    "promocion"
+  ],
+  "weak_fit_signals": [
+    "negocio muy pequeño sin flujo",
+    "bodega",
+    "operacion cerrada al publico"
+  ],
+  "common_objections": [
+    "no vendo publicidad",
+    "no sé si eso me deje dinero",
+    "yo no tengo espacio para eso",
+    "prefiero enfocarme en mi operación"
+  ],
+  "why_it_matters": "Sirve como pitch alterno cuando el valor no está en operación interna sino en monetizar atención, flujo o spots comerciales.",
+  "short_in_person_pitch": "Si tienes buena visibilidad o flujo, BrandMall te ayuda a monetizar mejor esos espacios comerciales.",
+  "suggested_opening_question": "¿Tu negocio recibe buen flujo de gente o tiene espacios visibles que hoy no estás monetizando?",
+  "target_tags": [
+    "visibility",
+    "ads",
+    "traffic",
+    "marketplace"
+  ]
+}

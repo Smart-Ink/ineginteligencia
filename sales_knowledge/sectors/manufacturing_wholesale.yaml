@@ -1,0 +1,47 @@
+{
+  "sector_name": "manufacturing_wholesale",
+  "denue_keywords": [
+    "manufactura",
+    "comercio al por mayor",
+    "mayoreo",
+    "industrial",
+    "planta",
+    "fabrica",
+    "distribucion",
+    "bodega"
+  ],
+  "business_type_keywords": [
+    "nomina",
+    "recursos humanos",
+    "rh",
+    "empleados",
+    "asistencia",
+    "imss",
+    "isr",
+    "cfdi",
+    "sat",
+    "cumplimiento"
+  ],
+  "recommended_app_order": [
+    "nomia",
+    "smart ink automation",
+    "novamind"
+  ],
+  "fit_signals": [
+    "operacion con personal",
+    "cumplimiento laboral",
+    "procesos administrativos repetitivos"
+  ],
+  "weak_signals": [
+    "micro negocio sin empleados",
+    "erp corporativo robusto"
+  ],
+  "notes": "Manufactura y mayoreo son el sector principal para NomIA cuando hay personal, asistencia, nómina y cumplimiento mexicano.",
+  "target_tags": [
+    "manufacturing",
+    "wholesale",
+    "payroll",
+    "hr",
+    "compliance"
+  ]
+}

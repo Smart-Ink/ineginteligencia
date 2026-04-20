@@ -1,0 +1,27 @@
+{
+  "app_name": "template_app",
+  "one_line_pitch": "Resumen corto del valor principal del app.",
+  "description": "Descripción breve de qué problema resuelve el app y para qué tipo de negocio está pensado.",
+  "ideal_business_types": [
+    "giro_1",
+    "giro_2"
+  ],
+  "good_fit_signals": [
+    "senial_1",
+    "senial_2"
+  ],
+  "weak_fit_signals": [
+    "senial_debil_1"
+  ],
+  "common_objections": [
+    "objecion_1",
+    "objecion_2"
+  ],
+  "why_it_matters": "Explica por qué vale la pena ofrecer este app en campo.",
+  "short_in_person_pitch": "Pitch corto, claro y dicho en lenguaje de negocio.",
+  "suggested_opening_question": "Pregunta corta para abrir conversación.",
+  "target_tags": [
+    "tag_1",
+    "tag_2"
+  ]
+}

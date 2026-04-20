@@ -1,0 +1,96 @@
+[denue]
+base_url = "https://www.inegi.org.mx/app/api/denue/v1/consulta"
+default_entity = "08"
+default_entity_name = "Chihuahua"
+default_page_size = 50
+max_proximity_radius_m = 5000
+token_env_var = "INEGI_DENUE_TOKEN"
+token = ""
+
+[sales]
+default_entity = "08"
+default_municipality = "Chihuahua"
+default_app_mode = "auto"
+default_limit = 30
+default_pick = 4
+sample_route_json = "output/sample_route.json"
+sample_route_csv = "output/sample_route.csv"
+apps_path = "sales_knowledge/apps"
+sectors_path = "sales_knowledge/sectors"
+city_rules_path = "sales_knowledge/city_rules/chihuahua_city.yaml"
+
+[crm]
+db_path = "data/chihuahua_crm.sqlite3"
+sample_customers_csv = "output/sample_customers.csv"
+sample_followups_csv = "output/sample_followups.csv"
+sample_support_csv = "output/sample_support.csv"
+sample_businesses_json = "output/sample_businesses.json"
+sample_quoted_csv = "output/sample_quoted.csv"
+sample_visited_csv = "output/sample_visited.csv"
+
+[actions.denue_search_smoke]
+description = "Smoke test del lookup DENUE base"
+command = "python scripts/denue_lookup.py search --query ferreteria --municipality Chihuahua --only-with-phone --limit 5"
+
+[actions.crm_init]
+description = "Inicializa el SQLite CRM local"
+command = "python scripts/crm.py db init"
+
+[actions.denue_import_smoke]
+description = "Importa ferreterias de Chihuahua al CRM local"
+command = "python scripts/denue_lookup.py import-search --query ferreteria --municipality Chihuahua --limit 10 --product \"Gestión 360\" --relation offered --status discovered"
+
+[actions.crm_followups_smoke]
+description = "Lista seguimientos pendientes en el CRM"
+command = "python scripts/crm.py followups due"
+
+[actions.crm_customers_export_smoke]
+description = "Exporta clientes del CRM a CSV"
+command = "python scripts/crm.py export customers --csv output/sample_customers.csv"
+
+[actions.route_planner_smoke]
+description = "Smoke test del planner comercial compacto"
+command = "python scripts/sales_route.py route --query papeleria --municipality Chihuahua --app gestion_360 --pick 4"
+
+[actions.crm_route_smoke]
+description = "Genera una ruta compacta desde leads guardados en el CRM"
+command = "python scripts/sales_route.py crm-route --municipality Chihuahua --pick 4 --follow-up-needed"
+
+[actions.export_sample_route]
+description = "Genera sample route JSON/CSV con papelerias de Chihuahua"
+command = "python scripts/sales_route.py route --query papeleria --municipality Chihuahua --app gestion_360 --pick 4 --export-json --export-csv"
+
+[denue.entities]
+"00" = "Todas las entidades"
+"01" = "Aguascalientes"
+"02" = "Baja California"
+"03" = "Baja California Sur"
+"04" = "Campeche"
+"05" = "Coahuila de Zaragoza"
+"06" = "Colima"
+"07" = "Chiapas"
+"08" = "Chihuahua"
+"09" = "Ciudad de Mexico"
+"10" = "Durango"
+"11" = "Guanajuato"
+"12" = "Guerrero"
+"13" = "Hidalgo"
+"14" = "Jalisco"
+"15" = "Mexico"
+"16" = "Michoacan de Ocampo"
+"17" = "Morelos"
+"18" = "Nayarit"
+"19" = "Nuevo Leon"
+"20" = "Oaxaca"
+"21" = "Puebla"
+"22" = "Queretaro"
+"23" = "Quintana Roo"
+"24" = "San Luis Potosi"
+"25" = "Sinaloa"
+"26" = "Sonora"
+"27" = "Tabasco"
+"28" = "Tamaulipas"
+"29" = "Tlaxcala"
+"30" = "Veracruz de Ignacio de la Llave"
+"31" = "Yucatan"
+"32" = "Zacatecas"

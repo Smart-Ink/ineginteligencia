@@ -1,0 +1,46 @@
+{
+  "sector_name": "restaurants",
+  "denue_keywords": [
+    "restaurante",
+    "cafe",
+    "cafeteria",
+    "snack",
+    "tacos",
+    "comida",
+    "mariscos"
+  ],
+  "business_type_keywords": [
+    "ticket",
+    "caja",
+    "ventas",
+    "consumo inmediato",
+    "inventario",
+    "ingredientes",
+    "personal",
+    "horarios",
+    "desperdicio",
+    "demanda"
+  ],
+  "recommended_app_order": [
+    "chefia",
+    "gestion_360",
+    "novamind",
+    "brandmall"
+  ],
+  "fit_signals": [
+    "rotacion diaria",
+    "control operativo",
+    "ventas rapidas"
+  ],
+  "weak_signals": [
+    "franquicia muy grande"
+  ],
+  "notes": "Restaurantes suelen ser primer fit para ChefIA cuando hay dolor de inventario y personal; gestion_360 queda como respaldo operativo general.",
+  "target_tags": [
+    "restaurants",
+    "pos",
+    "operations",
+    "inventory",
+    "staffing"
+  ]
+}

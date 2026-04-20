@@ -1,0 +1,46 @@
+{
+  "app_name": "gestion_360",
+  "one_line_pitch": "Punto de venta y control operativo para pequeños negocios en México.",
+  "description": "Gestión 360 ayuda a cobrar rápido, revisar ventas, controlar inventario y operar un negocio de mostrador sin depender de libretas o Excel suelto.",
+  "ideal_business_types": [
+    "abarrotes",
+    "papeleria",
+    "ferreteria",
+    "boutique",
+    "tienda",
+    "restaurante",
+    "cafeteria",
+    "miscelanea"
+  ],
+  "good_fit_signals": [
+    "inventario",
+    "mostrador",
+    "ticket",
+    "ventas",
+    "productos",
+    "stock",
+    "cobro",
+    "caja"
+  ],
+  "weak_fit_signals": [
+    "corporativo",
+    "marketplace publicitario",
+    "franquicia muy grande"
+  ],
+  "common_objections": [
+    "lo llevo en libreta",
+    "ya tengo caja pero no inventario",
+    "no quiero complicarme",
+    "no tengo tiempo para aprender otro sistema"
+  ],
+  "why_it_matters": "Sirve cuando el negocio necesita ordenar ventas, inventario y control diario en una sola herramienta fácil de mostrar en campo.",
+  "short_in_person_pitch": "Te ayuda a cobrar más rápido, controlar inventario y ver qué sí se vende sin llevar todo en libreta.",
+  "suggested_opening_question": "¿Hoy cómo controlan inventario, ventas y faltantes en la tienda?",
+  "target_tags": [
+    "retail",
+    "pos",
+    "inventory",
+    "operations",
+    "smb"
+  ]
+}

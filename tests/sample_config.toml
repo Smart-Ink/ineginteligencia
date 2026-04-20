@@ -1,0 +1,4 @@
+[denue]
+default_entity = "08"
+default_entity_name = "Chihuahua"
+token_env_var = "INEGI_DENUE_TOKEN"

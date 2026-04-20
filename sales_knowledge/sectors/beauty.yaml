@@ -1,0 +1,34 @@
+{
+  "sector_name": "beauty",
+  "denue_keywords": [
+    "estetica",
+    "spa",
+    "nails",
+    "salon",
+    "lash",
+    "belleza",
+    "barberia"
+  ],
+  "business_type_keywords": [
+    "citas",
+    "clientes frecuentes",
+    "servicios personales"
+  ],
+  "recommended_app_order": [
+    "novamind"
+  ],
+  "fit_signals": [
+    "agenda",
+    "seguimiento",
+    "whatsapp"
+  ],
+  "weak_signals": [
+    "inventario pesado"
+  ],
+  "notes": "En v1, belleza se identifica como sector interesante pero queda en manual review si el app mode es auto.",
+  "target_tags": [
+    "beauty",
+    "services",
+    "followup"
+  ]
+}

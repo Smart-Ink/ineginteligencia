@@ -1,0 +1,40 @@
+{
+  "sector_name": "retail",
+  "denue_keywords": [
+    "abarrotes",
+    "papeleria",
+    "ferreteria",
+    "boutique",
+    "miscelanea",
+    "tienda",
+    "comercio al por menor"
+  ],
+  "business_type_keywords": [
+    "mostrador",
+    "inventario",
+    "productos",
+    "ticket",
+    "caja"
+  ],
+  "recommended_app_order": [
+    "gestion_360",
+    "brandmall",
+    "novamind"
+  ],
+  "fit_signals": [
+    "operacion diaria",
+    "control de inventario",
+    "venta de productos"
+  ],
+  "weak_signals": [
+    "bodega industrial",
+    "mayoreo pesado"
+  ],
+  "notes": "Retail es el sector principal para Gestión 360 en Chihuahua capital.",
+  "target_tags": [
+    "retail",
+    "inventory",
+    "pos",
+    "smb"
+  ]
+}

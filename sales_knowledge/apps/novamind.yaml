@@ -1,0 +1,45 @@
+{
+  "app_name": "novamind",
+  "one_line_pitch": "Sistema WhatsApp-first para captación, organización y seguimiento comercial.",
+  "description": "NovaMind ayuda a negocios que dependen de WhatsApp, seguimiento de leads, clientes frecuentes y organización operativa ligera sin necesidad de un POS completo.",
+  "ideal_business_types": [
+    "servicios",
+    "consultorio",
+    "estudio",
+    "veterinaria",
+    "taller",
+    "agencia",
+    "estetica",
+    "spa"
+  ],
+  "good_fit_signals": [
+    "whatsapp",
+    "seguimiento",
+    "clientes",
+    "prospectos",
+    "crm",
+    "cotizaciones",
+    "mensajes"
+  ],
+  "weak_fit_signals": [
+    "inventario pesado",
+    "caja de mostrador",
+    "alto volumen de tickets"
+  ],
+  "common_objections": [
+    "ya contesto por WhatsApp normal",
+    "no necesito CRM",
+    "yo mismo me organizo",
+    "no quiero capturar datos manualmente"
+  ],
+  "why_it_matters": "Sirve cuando el problema principal es ordenar conversaciones, clientes y seguimiento sin perder oportunidades por desorden.",
+  "short_in_person_pitch": "Te ayuda a ordenar WhatsApp, dar seguimiento y no dejar ir clientes por falta de control.",
+  "suggested_opening_question": "¿Cómo organizan hoy a los clientes y seguimientos que llegan por WhatsApp?",
+  "target_tags": [
+    "services",
+    "crm",
+    "whatsapp",
+    "followup",
+    "smb"
+  ]
+}

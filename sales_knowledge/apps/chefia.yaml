@@ -1,0 +1,41 @@
+{
+  "app_name": "chefia",
+  "one_line_pitch": "Plataforma con IA que optimiza inventario, personal y ventas para restaurantes en Chihuahua.",
+  "description": "ChefIA es un dashboard SaaS para restaurantes pequeños y medianos que centraliza el control de inventario, la programación de personal y el registro de ventas, con sugerencias generadas por IA para compras y horarios. Resuelve el desperdicio de ingredientes, los horarios mal planificados y la falta de visibilidad sobre la demanda. Está dirigido a dueños y gerentes de restaurantes en Chihuahua, México.",
+  "ideal_business_types": [
+    "restaurantes independientes",
+    "fondas y cocinas economicas",
+    "cafeterias y cafes de especialidad"
+  ],
+  "good_fit_signals": [
+    "inventario",
+    "ingredientes",
+    "personal",
+    "horarios",
+    "ventas",
+    "desperdicio",
+    "demanda"
+  ],
+  "weak_fit_signals": [
+    "negocio sin inventario variable",
+    "operacion de una sola persona",
+    "erp robusto",
+    "pos robusto"
+  ],
+  "common_objections": [
+    "Ya llevo todo en cuaderno o Excel, no necesito otra herramienta",
+    "$299 al mes es caro para mi negocio",
+    "No tengo tiempo de capturar inventario y ventas todos los dias"
+  ],
+  "why_it_matters": "Los margenes en restaurantes son del dia a dia y se pierden por desperdicio, horas extra y compras mal planeadas. ChefIA convierte esos datos en decisiones concretas que se traducen en ahorro inmediato, algo facil de demostrar en campo con un dueño que ya siente el dolor.",
+  "short_in_person_pitch": "Soy de ChefIA. Ayudamos a restaurantes en Chihuahua a bajar desperdicio y ahorrar en personal usando IA. Es $299 al mes y tiene 7 dias gratis. ¿Le muestro en 2 minutos como funcionaria con su menu?",
+  "suggested_opening_question": "¿Como lleva hoy el control de su inventario y los horarios del personal?",
+  "target_tags": [
+    "restaurante",
+    "chihuahua",
+    "inventario",
+    "personal",
+    "ia",
+    "saas-pyme"
+  ]
+}

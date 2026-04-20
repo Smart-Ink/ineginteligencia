@@ -1,0 +1,38 @@
+{
+  "sector_name": "services",
+  "denue_keywords": [
+    "servicios",
+    "veterinaria",
+    "consultorio",
+    "taller",
+    "agencia",
+    "academia",
+    "estudio"
+  ],
+  "business_type_keywords": [
+    "clientes",
+    "seguimiento",
+    "mensajes",
+    "whatsapp"
+  ],
+  "recommended_app_order": [
+    "novamind",
+    "gestion_360",
+    "brandmall"
+  ],
+  "fit_signals": [
+    "trato con clientes",
+    "seguimiento comercial",
+    "organizacion de leads"
+  ],
+  "weak_signals": [
+    "operacion industrial",
+    "solo mayoreo"
+  ],
+  "notes": "Services agrupa negocios donde la venta depende más del seguimiento y organización que del inventario.",
+  "target_tags": [
+    "services",
+    "crm",
+    "followup"
+  ]
+}

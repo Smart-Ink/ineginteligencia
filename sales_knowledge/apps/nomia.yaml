@@ -1,0 +1,45 @@
+{
+  "app_name": "nomia",
+  "one_line_pitch": "Automatiza RH y nómina para PYMES mexicanas con cumplimiento normativo garantizado e IA.",
+  "description": "NomIA es un SaaS mexicano que digitaliza la gestión de recursos humanos y el cálculo de nómina para PYMES de manufactura y comercio al por mayor. Centraliza empleados, asistencia, cálculos de IMSS/ISR, periodos de pago y un asistente de IA para dudas de cumplimiento laboral (LFT, SAT, CFDI 4.0). Reduce errores manuales, evita multas y libera horas administrativas. Hecho por Smart Ink en Chihuahua.",
+  "ideal_business_types": [
+    "pymes de manufactura",
+    "empresas de comercio al por mayor",
+    "negocios con 10 a 200 empleados en mexico"
+  ],
+  "good_fit_signals": [
+    "nomina",
+    "rh",
+    "recursos humanos",
+    "empleados",
+    "asistencia",
+    "imss",
+    "isr",
+    "cfdi",
+    "sat",
+    "cumplimiento laboral"
+  ],
+  "weak_fit_signals": [
+    "empresa fuera de mexico",
+    "sap",
+    "oracle",
+    "menos de 3 empleados"
+  ],
+  "common_objections": [
+    "Ya uso un contador externo, no lo necesito",
+    "Es muy caro para mi tamaño de empresa",
+    "Migrar mis datos actuales va a ser complicado y tardado"
+  ],
+  "why_it_matters": "En Mexico, un error en el calculo de IMSS, ISR o timbrado CFDI puede costar miles de pesos en multas del SAT. Las PYMES pierden mas de 30 horas al mes en procesos manuales de nomina. NomIA elimina ese riesgo y ese tiempo perdido con calculos automaticos validados por IA y cumplimiento garantizado.",
+  "short_in_person_pitch": "Soy de NomIA, ayudamos a PYMES como la suya a automatizar nomina y RH cumpliendo siempre con IMSS, SAT y la Ley Federal del Trabajo. ¿Cuanto tiempo invierte hoy en procesar la nomina cada quincena?",
+  "suggested_opening_question": "¿Como procesan actualmente la nomina y la asistencia de su personal?",
+  "target_tags": [
+    "pyme_mexico",
+    "manufactura",
+    "comercio_mayoreo",
+    "nomina",
+    "rh",
+    "cumplimiento_sat",
+    "imss"
+  ]
+}

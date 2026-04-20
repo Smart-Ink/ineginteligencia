@@ -1,0 +1,11 @@
+{
+  "city_name": "Chihuahua",
+  "default_municipality": "Chihuahua",
+  "prefer_compact_routes": true,
+  "ideal_micro_route_stop_count": 4,
+  "ideal_radius_km": 3.0,
+  "soft_max_radius_km": 6.0,
+  "far_jump_km": 10.0,
+  "default_origin_mode": "cluster_start_stop",
+  "default_output_language": "es"
+}
